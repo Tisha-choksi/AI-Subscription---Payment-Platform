@@ -62,3 +62,7 @@ Thumbs.db
 
 # Docker
 docker/pgdata/
+
+# Next.js auto-generated agent docs (regenerated on every `next dev`)
+apps/web/AGENTS.md
+apps/web/CLAUDE.md
