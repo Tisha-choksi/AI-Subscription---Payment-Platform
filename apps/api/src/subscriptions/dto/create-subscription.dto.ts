@@ -1,6 +1,7 @@
 import { Type } from 'class-transformer';
-import { IsDate, IsEnum, IsNumber, IsOptional, IsPositive, IsString, MaxLength } from 'class-validator';
+import { IsDate, IsEnum, IsIn, IsNumber, IsOptional, IsPositive, IsString, MaxLength } from 'class-validator';
 import { BillingCycle, SubscriptionCategory } from '@subflow/database';
+import { CURRENCIES } from '../../common/constants/currencies';
 
 export class CreateSubscriptionDto {
   @IsString()
@@ -17,7 +18,7 @@ export class CreateSubscriptionDto {
   price: number;
 
   @IsOptional()
-  @IsString()
+  @IsIn(CURRENCIES)
   currency?: string;
 
   @IsOptional()
